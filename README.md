@@ -139,10 +139,9 @@ commercial distribution. The macOS guide explains its image hosting settings.
 | ----------------------- | ------------------------------------------------- |
 | `main`                  | Integration branch with every OS                  |
 | `feat/{name}-portfolio` | A customized portfolio                            |
-| `release/macos`         | macOS desktop only                                |
-| `release/ubuntu`        | Ubuntu desktop only                               |
-| `release/windows`       | Windows desktop only                              |
-| `release/all`           | All three desktops, with the BIOS picker          |
+| `release/IPortfolio`    | macOS desktop only                                |
+| `release/KernelFolio`   | Ubuntu desktop only                               |
+| `release/WinFolio`      | Windows desktop only                              |
 
 Commit subjects start with `common -`, `macos -`, `ubuntu -`, or `windows -`
 according to the affected component. Shared source, settings, and assets
@@ -152,9 +151,9 @@ customization guide.
 From the integration branch, regenerate release snapshots after changes:
 
 ```bash
-npm run release -- macos
+npm run release -- IPortfolio
 npm run release -- --all
-npm run release -- windows --from feat/example-portfolio
+npm run release -- WinFolio --from feat/example-portfolio
 ```
 
 The script uses a temporary worktree, removes other OS folders, checks assets,
@@ -166,7 +165,7 @@ own verified snapshot. The script never pushes.
 For distribution, export the desired branch as source files, for example:
 
 ```bash
-git archive --format=zip --output=portfolio-macos.zip release/macos
+git archive --format=zip --output=portfolio-macos.zip release/IPortfolio
 ```
 
 The archive contains the tracked template files without repository history,

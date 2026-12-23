@@ -1,6 +1,6 @@
 # Ubuntu
 
-The Ubuntu (GNOME)-style desktop. Release branch: `release/ubuntu`.
+The Ubuntu (GNOME)-style desktop. Release branch: `release/KernelFolio`.
 
 **Flow:** BIOS → `/ubuntu/boot`: boot splash (Ubuntu logo and dots) →
 `/ubuntu/login` lock screen (any click or key unlocks) → `/ubuntu` desktop.
