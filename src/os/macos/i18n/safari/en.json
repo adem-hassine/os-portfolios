@@ -1,0 +1,9 @@
+{
+  "favorites": "Favorites",
+  "frequentlyVisited": "Frequently Visited",
+  "privacyReport": "Privacy Report",
+  "privacyTrackers": "In the last seven days, Safari has prevent {{count}} tracker from profiling you.",
+  "offlineTitle": "You Are Not Connected to the Internet",
+  "offlineDescription": "This page can't be displayed because your computer is currently offline.",
+  "searchPlaceholder": "Search or enter website name"
+}

@@ -1,0 +1,9 @@
+{
+  "favorites": "Favoris",
+  "frequentlyVisited": "Fréquemment visités",
+  "privacyReport": "Rapport de confidentialité",
+  "privacyTrackers": "Au cours des sept derniers jours, Safari a empêché {{count}} traqueur de vous profiler.",
+  "offlineTitle": "Vous n'êtes pas connecté à Internet",
+  "offlineDescription": "Cette page ne peut pas être affichée car votre ordinateur est actuellement hors ligne.",
+  "searchPlaceholder": "Rechercher ou saisir le nom d'un site web"
+}

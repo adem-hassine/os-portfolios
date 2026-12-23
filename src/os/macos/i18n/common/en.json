@@ -1,0 +1,10 @@
+{
+  "desktop": "Desktop",
+  "batteryMessage": "Fully energized and ready to bring your project to life!",
+  "language.current": "Current language: {{label}}",
+  "terminal": {
+    "found": "Hey, you found the terminal!",
+    "getStartedPrefix": "Type",
+    "getStartedSuffix": "to get started."
+  }
+}

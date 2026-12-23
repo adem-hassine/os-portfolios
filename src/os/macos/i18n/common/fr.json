@@ -1,0 +1,10 @@
+{
+  "desktop": "Bureau",
+  "batteryMessage": "Complètement chargé et prêt à donner vie à votre projet !",
+  "language.current": "Langue actuelle : {{label}}",
+  "terminal": {
+    "found": "Salut, vous avez trouvé le terminal !",
+    "getStartedPrefix": "Tapez",
+    "getStartedSuffix": "pour commencer."
+  }
+}

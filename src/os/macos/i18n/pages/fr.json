@@ -1,0 +1,134 @@
+{
+  "hero": {
+    "trusted": "Approuvé par les clients du monde entier",
+    "location": "Votre localisation",
+    "tagline": "Développeur Logiciel",
+    "email": "vous@exemple.com",
+    "name": "Votre nom",
+    "title": "Développeur Logiciel | Expert Web et Backend",
+    "summary": "Que vous soyez un <highlight>fondateur</highlight> cherchant à sécuriser votre <highlight>solution SSO Entreprise</highlight>, un <highlight>CTO de startup</highlight> qui fait évoluer son <highlight>backend</highlight>, ou une équipe lançant des <highlight>produits propulsés par l’IA</highlight>, j’apporte la <highlight>profondeur d’ingénierie</highlight> nécessaire pour transformer votre vision en un système <highlight>robuste et sécurisé</highlight>, et <highlight>haute performance prêt à évoluer.</highlight> Avec plus de <highlight>8 ans d’expérience</highlight>, j’ai acquis une solide expertise dans plusieurs domaines, notamment le <highlight>développement backend et frontend</highlight>, ainsi que le <highlight>DevOps</highlight>. J’apporte non seulement une expertise technique, mais aussi d’excellentes <highlight>capacités de communication</highlight> et de <highlight>collaboration</highlight>, ce qui me permet de <highlight>diriger</highlight> et de travailler efficacement avec des <highlight>équipes diverses.</highlight>",
+    "advert": {
+      "title": "Révolution de l'IA",
+      "description": "L'IA prendra le monde d'assaut mais ne remplacera jamais les personnes talentueuses."
+    }
+  },
+  "sidebar": {
+    "availableForHire": "Disponible à l’embauche",
+    "favorites": "Favoris",
+    "about": "À propos",
+    "portfolio": "Portfolio",
+    "tools": "Outils",
+    "faq": "FAQ",
+    "socials": "Réseaux sociaux"
+  },
+  "services": {
+    "badge": "Outils & Services",
+    "heading": "Outils Intelligents, Impact Durable",
+    "subtitle": "Fournir des services qui fusionnent la technologie, la créativité et la stratégie pour un succès mesurable."
+  },
+  "faq": {
+    "badge": "FAQ",
+    "heading": "Des Réponses à Portée de Main",
+    "subtitle": "Trouvez des réponses rapides aux questions courantes et tout ce dont vous avez besoin pour commencer.",
+    "items": [
+      {
+        "question": "Pouvez-vous aider à migrer ou moderniser une application basée sur Java?",
+        "answer": "J'ai de l'expérience dans la mise à niveau des systèmes Java hérités (du JDK 8 au 23) en améliorant les performances et en intégrant des frameworks modernes tout en maintenant la stabilité."
+      },
+      {
+        "question": "Gérez-vous également le développement frontend ou uniquement le backend?",
+        "answer": "Je travaille sur Java (Spring Boot, Quarkus, REST APIs / SOAP / GraphQL) pour le backend et React/Angular pour le frontend, ce qui me permet de livrer des solutions de bout en bout qui sont robustes, évolutives et capables de supporter des environnements exigeants."
+      },
+      {
+        "question": "Pouvez-vous intégrer des API tierces ou des outils d'entreprise dans les projets?",
+        "answer": "J'ai intégré plusieurs API et services d'entreprise (authentification, paiement, traitement des données, etc.), ainsi que des solutions tierces telles que les CRM, B2B, B2C sur les couches backend et frontend."
+      },
+      {
+        "question": "Comment assurez-vous la sécurité dans vos projets?",
+        "answer": "Je mets en œuvre les meilleures pratiques d'authentification et d'autorisation d'entreprise, en tirant parti de l'SSO (SAML, OIDC, WS-Fed, OAuth2), de la gestion du cycle de vie des utilisateurs (SCIM/provisioning) et des flux de travail sécurisés conformes aux directives OWASP."
+      },
+      {
+        "question": "Fournissez-vous de la documentation et un transfert de connaissances?",
+        "answer": "Je fournis une documentation complète et un transfert de connaissances en utilisant des outils comme Notion, Exceldiagrams et des README détaillés, ainsi que des présentations du code et des sessions de passation pour assurer la continuité du projet."
+      },
+      {
+        "question": "Comment travaillez-vous généralement avec les équipes?",
+        "answer": "Je suis à l'aise de travailler dans des environnements agiles et je m'adapte au flux de travail de l'équipe. J'utilise des outils comme Git, Jira et ClickUp pour la gestion de projet, des pipelines CI/CD pour une livraison fluide et des plateformes de communication telles que Microsoft Teams / Slack pour rester connecté et aligné."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Témoignages",
+    "heading": "Histoires de Confiance et de Transformation",
+    "subtitle": "Expériences et perspectives de ceux qui m'ont fait confiance pour concrétiser leur vision.",
+    "items": [
+      {
+        "name": "Alex Morgan",
+        "company": "Tech Innovations Inc",
+        "title": "Lead Developer",
+        "country": "États-Unis",
+        "text": "L’expertise technique et l’approche de résolution de problèmes étaient remarquables. La solution livrée a dépassé les attentes, la communication est restée claire et le projet a avancé de manière fluide."
+      },
+      {
+        "name": "Sarah Manager",
+        "title": "Chef de Produit",
+        "company": "Digital Solutions",
+        "country": "Canada",
+        "text": "La livraison des projets s’est nettement améliorée grâce à une forte profondeur technique et à des choix d’architecture évolutifs. Les concepts complexes ont été expliqués clairement et le travail est resté fiable tout au long de la collaboration."
+      },
+      {
+        "name": "Michael CEO",
+        "company": "StartUp Labs",
+        "title": "Fondateur & PDG",
+        "country": "Royaume-Uni",
+        "text": "Le travail sur l’infrastructure et la conception de systèmes était exceptionnel. La communication réactive, le professionnalisme constant et la qualité d’exécution ont rendu la collaboration très sereine."
+      },
+      {
+        "name": "David Security",
+        "company": "SecureNet Systems",
+        "title": "Responsable Sécurité",
+        "country": "Allemagne",
+        "text": "L’approche de conception sécurisée des systèmes était exemplaire. Le respect des bonnes pratiques et la rigueur technique ont permis un résultat fiable et très professionnel."
+      }
+    ]
+  },
+  "certifications": {
+    "badge": "Crédits",
+    "heading": "Apprentissage, Crédits et Axes d’Expertise",
+    "subtitle": "Un petit ensemble de crédits orientés logiciel qui reflètent les forces frontend, backend et delivery.",
+    "items": [
+      {
+        "title": "Certificat d’Architecture Frontend",
+        "description": "Couvre les systèmes de design responsifs, l’accessibilité, les composants réutilisables et l’architecture frontend moderne pour des produits logiciels soignés."
+      },
+      {
+        "title": "Certificat de Livraison Backend",
+        "description": "Reconnaît le travail pratique sur les API, les modèles de données, les tests, les flux d’authentification et les services backend scalables avec Java et Spring Boot."
+      },
+      {
+        "title": "Certificat Cloud & DevOps",
+        "description": "Met en avant la conteneurisation, le CI/CD, les pipelines de déploiement et les pratiques de livraison prêtes pour le cloud."
+      }
+    ],
+    "linkText": "Détails"
+  },
+  "projects": {
+    "badge": "Projets",
+    "heading": "Des produits logiciels, conçus de bout en bout",
+    "subtitle": "Découvrez des travaux de portfolio, de productivité, d’analytics et de design system créés pour une marque logicielle fictive."
+  },
+  "projectDetails": {
+    "labels": {
+      "role": "RÔLE",
+      "company": "PROJET",
+      "sector": "DOMAINE",
+      "duration": "CALENDRIER",
+      "type": "FORMAT",
+      "skillsDeliverables": "STACK & RÉSULTATS"
+    },
+    "loadingText": "Chargement des détails...",
+    "imageCounter": "{idx}/{total}",
+    "seeMoreProjects": "Découvrir plus de projets",
+    "seeMoreSubtitle": "Parcourez d’autres travaux logiciels du portfolio."
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "hero": {
+    "trusted": "Trusted by clients worldwide",
+    "location": "Your location",
+    "tagline": "Software Developer",
+    "email": "you@example.com",
+    "name": "Zoe Parker",
+    "title": "Software Developer | Web & Backend Expert",
+    "summary": "Whether you’re a <highlight>founder</highlight> looking to ensure your <highlight>Entreprise SSO solution</highlight>, a <highlight>startup CTO</highlight> scaling your <highlight>backend</highlight>, or a team launching <highlight>AI-powered products</highlight>, I bring the <highlight>engineering depth</highlight> to turn your vision into a <highlight>robust, secure</highlight>, and <highlight>high-performance system ready for scale.</highlight> With over <highlight>8 years of experience</highlight>, I’ve gained strong expertise across multiple areas, including <highlight>Backend Development , Frontend Development</highlight>, and <highlight>DevOps</highlight>. I bring not only technical depth but also <highlight>excellent communication</highlight> and <highlight>collaboration skills</highlight>, allowing me to <highlight>lead</highlight> and work effectively with <highlight>diverse teams.</highlight>",
+    "advert": {
+      "title": "AI Revolution",
+      "description": "AI will take over the world but will never replace talented people."
+    }
+  },
+  "sidebar": {
+    "availableForHire": "Available for hire",
+    "favorites": "Favorites",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "tools": "Tools",
+    "faq": "FAQ",
+    "socials": "Socials"
+  },
+  "services": {
+    "badge": "Tools & Services",
+    "heading": "Smart Tools, Lasting Impact",
+    "subtitle": "Delivering services that merge technology, creativity, and strategy for measurable success."
+  },
+  "faq": {
+    "badge": "FAQ",
+    "heading": "Answers at Your Fingertips",
+    "subtitle": "Find quick answers to common questions and everything you need before getting started.",
+    "items": [
+      {
+        "question": "Can you help migrate or modernize a Java-based application?",
+        "answer": "I have experience upgrading legacy Java systems (from JDK 8 to 23) improving performance, and integrating modern frameworks while maintaining stability."
+      },
+      {
+        "question": "Do you also handle frontend development or only backend?",
+        "answer": "I work across both Java (Spring Boot, Quarkus, REST APIs / SOAP / GraphQL) for backend and React/Angular for frontend, enabling me to deliver end-to-end solutions that are robust, scalable, and capable of withstanding demanding environments."
+      },
+      {
+        "question": "Can you integrate third-party APIs or enterprise tools into projects?",
+        "answer": "I have integrated multiple APIs and enterprise services (authentication, payment, data processing, etc.), as well as third-party solutions such as CRMs,B2B, B2C across both backend and frontend layers."
+      },
+      {
+        "question": "How do you ensure security in your projects?",
+        "answer": "I implement enterprise authentication and authorization best practices, leveraging SSO (SAML, OIDC, WS-Fed, OAuth2), user lifecycle management (SCIM/provisioning), and secure workflows aligned with OWASP guidelines."
+      },
+      {
+        "question": "Do you provide documentation and knowledge transfer?",
+        "answer": "I provide thorough documentation and knowledge transfer using tools like Notion, Exceldiagrams, and detailed READMEs, along with code walkthroughs and handover sessions to ensure smooth project continuity."
+      },
+      {
+        "question": "How do you usually collaborate with teams?",
+        "answer": "I'm comfortable working in agile environments and adapt to the team's workflow. I use tools like Git, Jira, and ClickUp for project management, CI/CD pipelines for smooth delivery, and communication platforms such as Microsoft Teams / Slack to stay connected and aligned."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "heading": "Stories of Trust and Transformation",
+    "subtitle": "Insights and experiences from those who trusted me to bring their vision to life.",
+    "items": [
+      {
+        "name": "Alex Morgan",
+        "company": "Tech Innovations Inc",
+        "title": "Lead Developer",
+        "country": "United States",
+        "text": "The technical expertise and problem-solving approach were outstanding. The final solution exceeded expectations, communication stayed clear, and the whole project moved smoothly from start to finish."
+      },
+      {
+        "name": "Sarah Manager",
+        "title": "Product Manager",
+        "company": "Digital Solutions",
+        "country": "Canada",
+        "text": "Project delivery improved significantly thanks to strong technical depth and scalable architecture decisions. Complex concepts were explained clearly, and the work stayed reliable throughout the engagement."
+      },
+      {
+        "name": "Michael CEO",
+        "company": "StartUp Labs",
+        "title": "Founder & CEO",
+        "country": "United Kingdom",
+        "text": "Infrastructure and system design work was exceptional. Responsive communication, consistent professionalism, and high-quality execution made the collaboration easy to trust."
+      },
+      {
+        "name": "David Security",
+        "company": "SecureNet Systems",
+        "title": "Security Lead",
+        "country": "Germany",
+        "text": "The secure system design approach was exemplary. Strong attention to best practices and technical rigor made the outcome dependable and professional."
+      }
+    ]
+  },
+  "certifications": {
+    "badge": "Credentials",
+    "heading": "Learning, Credentials, and Focus Areas",
+    "subtitle": "A small set of software-focused credentials that reflect frontend, backend, and delivery strengths.",
+    "items": [
+      {
+        "title": "Frontend Architecture Certificate",
+        "description": "Covers responsive design systems, accessibility, reusable components, and modern frontend architecture for polished software products."
+      },
+      {
+        "title": "Backend Delivery Certificate",
+        "description": "Recognizes practical work on APIs, data models, testing, authentication flows, and scalable backend services using Java and Spring Boot."
+      },
+      {
+        "title": "Cloud & DevOps Certificate",
+        "description": "Highlights containerization, CI/CD, deployment pipelines, and cloud-ready delivery practices for modern web applications."
+      }
+    ],
+    "linkText": "Details"
+  },
+  "projects": {
+    "badge": "Projects",
+    "heading": "Software Products, Built End to End",
+    "subtitle": "Explore portfolio, productivity, analytics, and design-system work created for a mock software brand."
+  },
+  "projectDetails": {
+    "labels": {
+      "role": "ROLE",
+      "company": "PROJECT",
+      "sector": "DOMAIN",
+      "duration": "TIMELINE",
+      "type": "FORMAT",
+      "skillsDeliverables": "STACK & OUTCOMES"
+    },
+    "loadingText": "Loading details...",
+    "imageCounter": "{idx}/{total}",
+    "seeMoreProjects": "Explore More Projects",
+    "seeMoreSubtitle": "Browse other software work in the portfolio."
+  }
+}
