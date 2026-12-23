@@ -1,6 +1,6 @@
 # Windows
 
-The Windows 11-style desktop. Release branch: `release/windows`.
+The Windows 11-style desktop. Release branch: `release/WinFolio`.
 
 **Flow:** BIOS → `/windows/boot` (Windows logo and spinner) → `/windows/login`
 (lock screen; any click or key signs in) → `/windows` (desktop). The boot
