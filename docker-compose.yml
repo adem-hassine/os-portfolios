@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  # Development service
+  freelancer-portfolio-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: builder
+      args:
+        - VITE_ENABLE_I18N=${VITE_ENABLE_I18N:-true}
+        - VITE_ENABLE_PROFILING=${VITE_ENABLE_PROFILING:-true}
+        - VITE_APP_NAME=${VITE_APP_NAME:-Freelancer Portfolio}
+        - VITE_SITE_NAME=${VITE_SITE_NAME:-Freelancer Portfolio}
+        - VITE_SITE_TITLE=${VITE_SITE_TITLE:-Freelancer Portfolio}
+        - VITE_SITE_AUTHOR=${VITE_SITE_AUTHOR:-Zoe Parker}
+        - VITE_SITE_URL=${VITE_SITE_URL:-https://your-domain.com}
+        - VITE_SITE_DESC=${VITE_SITE_DESC:-Professional Freelancer Portfolio}
+        - VITE_SITE_KEYWORDS=${VITE_SITE_KEYWORDS:-freelancer, developer, portfolio}
+        - VITE_OG_TITLE=${VITE_OG_TITLE:-Freelancer Portfolio}
+        - VITE_OG_DESC=${VITE_OG_DESC:-Professional Freelancer Portfolio}
+        - VITE_OG_IMAGE=${VITE_OG_IMAGE:-https://your-domain.com/og/portfolio-og.png}
+        - VITE_OG_TYPE=${VITE_OG_TYPE:-website}
+        - VITE_TWITTER_TITLE=${VITE_TWITTER_TITLE:-Freelancer Portfolio}
+        - VITE_TWITTER_DESC=${VITE_TWITTER_DESC:-Professional Freelancer Portfolio}
+        - VITE_TWITTER_IMAGE=${VITE_TWITTER_IMAGE:-https://your-domain.com/og/portfolio-og.png}
+        - VITE_TWITTER_CARD=${VITE_TWITTER_CARD:-summary_large_image}
+        - VITE_APP_VERSION=${VITE_APP_VERSION:-1.0.0}
+        - VITE_DEV_MODE=true
+    ports:
+      - "3000:4000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - VITE_ENABLE_I18N=${VITE_ENABLE_I18N:-true}
+      - VITE_ENABLE_PROFILING=${VITE_ENABLE_PROFILING:-true}
+      - VITE_APP_NAME=${VITE_APP_NAME:-Freelancer Portfolio}
+      - VITE_APP_VERSION=${VITE_APP_VERSION:-1.0.0}
+      - VITE_DEV_MODE=true
+    command: npm run dev -- --host 0.0.0.0
+    profiles:
+      - dev
+
+  # Production service
+  freelancer-portfolio:
+    image: freelancer-portfolio:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+      args:
+        - VITE_ENABLE_I18N=${VITE_ENABLE_I18N:-true}
+        - VITE_ENABLE_PROFILING=${VITE_ENABLE_PROFILING:-false}
+        - VITE_APP_NAME=${VITE_APP_NAME:-Freelancer Portfolio}
+        - VITE_APP_VERSION=${VITE_APP_VERSION:-1.0.0}
+        - VITE_DEV_MODE=false
+    ports:
+      - "80:80"
+    environment:
+      - VITE_ENABLE_I18N=${VITE_ENABLE_I18N:-true}
+      - VITE_ENABLE_PROFILING=${VITE_ENABLE_PROFILING:-false}
+      - VITE_APP_NAME=${VITE_APP_NAME:-Freelancer Portfolio}
+      - VITE_APP_VERSION=${VITE_APP_VERSION:-1.0.0}
+      - VITE_DEV_MODE=false
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    profiles:
+      - prod
+
+networks:
+  default:
+    name: freelancer-portfolio-network
