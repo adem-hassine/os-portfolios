@@ -10,7 +10,7 @@ const WindowsNotFound = lazy(() => import('./components/screen/not-found'));
 
 const manifest: OsManifest = {
   id: 'windows',
-  label: 'Windows — Portfolio Desktop',
+  label: 'Windows — WinFolio',
   hint: 'Boot the Windows-style portfolio experience',
   order: 3,
   entry: WINDOWS_ROUTES.BOOT,
