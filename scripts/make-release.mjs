@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Publish a verified source snapshot to release/<os>.
+ * Publish a verified source snapshot to release/<name>.
  * Each single-OS release keeps its own history and excludes other OS folders.
  * The source checkout is untouched and nothing is pushed.
  *
- *   npm run release -- macos
- *   npm run release -- windows --from feat/x
+ *   npm run release -- IPortfolio
+ *   npm run release -- WinFolio --from feat/x
  *   npm run release -- --all
  */
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -17,10 +17,9 @@ import { findMissingAssets } from './lib/asset-refs.mjs';
 
 /** Release name → OS folders it keeps. */
 const RELEASES = {
-  macos: ['macos'],
-  ubuntu: ['ubuntu'],
-  windows: ['windows'],
-  all: ['macos', 'ubuntu', 'windows'],
+  IPortfolio: ['macos'],
+  KernelFolio: ['ubuntu'],
+  WinFolio: ['windows'],
 };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -130,7 +129,7 @@ for (const name of names) {
 
     const tree = git(['write-tree'], worktree);
     if (!previous || git(['rev-parse', `${previous}^{tree}`]) !== tree) {
-      const message = `${name === 'all' ? 'common' : name} - release from ${from} ${sourceSha}`;
+      const message = `${keep[0]} - release from ${from} ${sourceSha}`;
       const parents = previous ? ['-p', previous] : [];
       const commit = git(['commit-tree', tree, ...parents, '-m', message], worktree);
       // Compare-and-swap prevents overwriting a concurrent branch update.

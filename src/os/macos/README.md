@@ -1,6 +1,6 @@
 # macOS
 
-The macOS-style desktop. Release branch: `release/macos`.
+The macOS-style desktop. Release branch: `release/IPortfolio`.
 
 **Flow:** BIOS → `/macos/boot` (boot animation) → `/macos/login` → `/macos` (desktop).
 Apps open as windows and deep-link as `/macos/<appId>`; project details as
