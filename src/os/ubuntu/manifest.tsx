@@ -8,7 +8,7 @@ const UbuntuNotFound = lazy(() => import('@/layouts/not-found').then(mod => ({ d
 
 const manifest: OsManifest = {
   id: 'ubuntu',
-  label: 'Ubuntu — Portfolio Desktop',
+  label: 'Ubuntu — KernelFolio',
   hint: 'Boot the Ubuntu-style portfolio experience',
   order: 2,
   entry: UBUNTU_ROUTES.BOOT,
