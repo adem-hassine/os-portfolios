@@ -1,0 +1,57 @@
+[
+  {
+    "id": "timeline",
+    "question": {
+      "en": "How long does it take to complete a project?",
+      "fr": "Combien de temps faut-il pour réaliser un projet ?"
+    },
+    "answer": {
+      "en": "It depends on scope. A landing page or small integration usually lands in one to two weeks; a full product with backend, auth and CI/CD typically runs six to twelve weeks. You get a written estimate with milestones before any work starts.",
+      "fr": "Cela dépend du périmètre. Une landing page ou une petite intégration prend une à deux semaines ; un produit complet avec backend, authentification et CI/CD demande généralement six à douze semaines. Vous recevez une estimation écrite avec des jalons avant le début des travaux."
+    }
+  },
+  {
+    "id": "process",
+    "question": {
+      "en": "What does the working process look like?",
+      "fr": "Comment se déroule la collaboration ?"
+    },
+    "answer": {
+      "en": "A short discovery call, then a written scope. From there we work in weekly increments: you see a deployed preview every week and can redirect at any point rather than waiting for a big reveal at the end.",
+      "fr": "Un court appel de cadrage, puis un périmètre écrit. Ensuite nous avançons par incréments hebdomadaires : vous voyez un aperçu déployé chaque semaine et pouvez réorienter à tout moment, plutôt que d’attendre une grande livraison finale."
+    }
+  },
+  {
+    "id": "stack",
+    "question": {
+      "en": "Which technologies do you work with?",
+      "fr": "Avec quelles technologies travaillez-vous ?"
+    },
+    "answer": {
+      "en": "React and TypeScript on the front end, Java/Spring Boot and Python on the back end, with PostgreSQL or MongoDB for data, all shipped through Docker and CI/CD. If your stack differs, say so early — adapting is usually cheaper than rewriting.",
+      "fr": "React et TypeScript côté front, Java/Spring Boot et Python côté back, avec PostgreSQL ou MongoDB pour les données, le tout livré via Docker et CI/CD. Si votre stack diffère, dites-le tôt : s’adapter coûte généralement moins cher que réécrire."
+    }
+  },
+  {
+    "id": "maintenance",
+    "question": {
+      "en": "Do you support the project after launch?",
+      "fr": "Assurez-vous le suivi après la mise en ligne ?"
+    },
+    "answer": {
+      "en": "Yes. Every delivery includes documentation and a handover session. Ongoing support — bug fixes, monitoring and small features — is available as a monthly retainer if you want it.",
+      "fr": "Oui. Chaque livraison inclut la documentation et une session de passation. Un suivi continu — correctifs, supervision et petites évolutions — est disponible en forfait mensuel si vous le souhaitez."
+    }
+  },
+  {
+    "id": "rates",
+    "question": {
+      "en": "How do you charge?",
+      "fr": "Comment facturez-vous ?"
+    },
+    "answer": {
+      "en": "Fixed price for well-defined scopes, day rate for open-ended or exploratory work. Either way the number is agreed up front and there are no surprises on the invoice.",
+      "fr": "Forfait pour un périmètre bien défini, tarif journalier pour un travail ouvert ou exploratoire. Dans les deux cas, le montant est convenu à l’avance et la facture ne réserve aucune surprise."
+    }
+  }
+]

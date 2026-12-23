@@ -1,0 +1,253 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #0f71d2;
+  --color-secondary: #ff6b6b;
+  --color-accent: #4ade80;
+  --color-success: #22c55e;
+  --color-warning: #facc15;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+  --color-purple-light: #6773bd;
+  --color-gray: #8d95b7;
+  --color-light: #dbe7ff;
+  --color-lighterGray: #eaeaea;
+  --color-lightGray: #707070;
+  --color-dark: #2c2c2c;
+
+  --font-sans: Inter, sans-serif;
+  --font-primary: Inter, sans-serif;
+  --font-secondary: ClashDisplay, sans-serif;
+  --font-mono: Fira Code, monospace;
+
+  /* ── Ubuntu OS palette (ported from the Ubuntu portfolio's Tailwind v3 config) ──
+       Defined as color tokens so bg-ub-*, text-ubt-* and border-ubb-* all compile. */
+  --color-ub-grey: #111111;
+  --color-ub-warm-grey: #aea79f;
+  --color-ub-cool-grey: #333333;
+  --color-ub-orange: #e95420;
+  --color-ub-lite-abrgn: #77216f;
+  --color-ub-med-abrgn: #5e2750;
+  --color-ub-drk-abrgn: #2c001e;
+  --color-ub-window-title: #201f1f;
+  --color-ub-gedit-dark: #021b33;
+  --color-ub-gedit-light: #003b70;
+  --color-ub-gedit-darker: #010d1a;
+
+  --color-ubt-grey: #f6f6f5;
+  --color-ubt-warm-grey: #aea79f;
+  --color-ubt-cool-grey: #333333;
+  --color-ubt-blue: #3465a4;
+  --color-ubt-green: #4e9a06;
+  --color-ubt-gedit-orange: #f39a21;
+  --color-ubt-gedit-blue: #50b6c6;
+  --color-ubt-gedit-dark: #003b70;
+
+  --color-ubb-orange: #e95420;
+
+  --color-ubuntu-window: var(--ubuntu-window-bg);
+  --color-ubuntu-titlebar: var(--ubuntu-titlebar-bg);
+  --color-ubuntu-taskbar: var(--ubuntu-taskbar-bg);
+  --color-ubuntu-dock: var(--ubuntu-dock-bg);
+  --color-ubuntu-dropdown: var(--ubuntu-dropdown-bg);
+  --color-ubuntu-chrome-text: var(--ubuntu-chrome-text);
+  --color-ubuntu-chrome-text-muted: var(--ubuntu-chrome-text-muted);
+  --color-ubuntu-chrome-border: var(--ubuntu-chrome-border);
+}
+
+/* ── Semantic surface tokens (theme aware) ──────────────────────────── */
+:root {
+  --surface-base: #ffffff;
+  --surface-window: #ffffff;
+  --surface-card: #ffffff;
+  --surface-muted: #eaeaea;
+  --surface-accent: #dbe7ff;
+  --text-primary: #111111;
+  --text-secondary: #4b5563;
+  --text-muted: #707070;
+  --border-subtle: #e5e7eb;
+
+  --ubuntu-window-bg: #ffffff;
+  --ubuntu-titlebar-bg: #333333;
+  --ubuntu-taskbar-bg: #1A1A1A;
+  --ubuntu-dock-bg: #00000080;
+  --ubuntu-dropdown-bg: #1A1A1A;
+  --ubuntu-chrome-text: #f1f5f9;
+  --ubuntu-chrome-text-muted: #94a3b8;
+  --ubuntu-chrome-border: rgba(255, 255, 255, 0.1);
+}
+
+.dark,
+[data-theme='dark'] {
+  --surface-base: #0b0f17;
+  --surface-window: #111827;
+  --surface-card: #1f2937;
+  --surface-muted: #1f2937;
+  --surface-accent: #1e293b;
+  --text-primary: #f3f4f6;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  color-scheme: dark;
+
+  --ubuntu-window-bg: #1A1A1A;
+  --ubuntu-titlebar-bg: #333333;
+  --ubuntu-taskbar-bg: #1A1A1A;
+  --ubuntu-dock-bg: #1A1A1A;
+  --ubuntu-dropdown-bg: #1A1A1A;
+  --ubuntu-chrome-text: #f1f5f9;
+  --ubuntu-chrome-text-muted: #94a3b8;
+  --ubuntu-chrome-border: rgba(255, 255, 255, 0.1);
+}
+
+html,
+body {
+  background-color: var(--surface-base);
+  color: var(--text-primary);
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+.window-content {
+  @apply bg-lighterGray dark:bg-neutral-900 dark:text-neutral-100;
+}
+
+.inner-window {
+  @apply bg-white dark:bg-neutral-800 dark:text-neutral-100;
+}
+
+/* ── Global dark-mode overrides for common utility classes ──
+   Catches components that don't yet ship dedicated dark: variants. */
+.dark .bg-white {
+  background-color: var(--surface-window) !important;
+}
+.dark .bg-light {
+  background-color: var(--surface-accent) !important;
+}
+.dark .bg-lighterGray {
+  background-color: var(--surface-muted) !important;
+}
+.dark .bg-gray-50,
+.dark .bg-gray-100 {
+  background-color: var(--surface-muted) !important;
+}
+.dark .bg-blue-50 {
+  background-color: rgba(59, 130, 246, 0.18) !important;
+}
+.dark .bg-purple-100 {
+  background-color: rgba(168, 85, 247, 0.2) !important;
+}
+.dark .bg-\[\#F6F6F6\],
+.dark .bg-\[\#f6f6f7\] {
+  background-color: var(--surface-muted) !important;
+}
+
+.dark .text-black {
+  color: var(--text-primary) !important;
+}
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-gray-700 {
+  color: var(--text-primary) !important;
+}
+.dark .text-gray-600,
+.dark .text-gray-500 {
+  color: var(--text-secondary) !important;
+}
+.dark .text-gray-400 {
+  color: var(--text-muted) !important;
+}
+.dark .text-lightGray {
+  color: var(--text-secondary) !important;
+}
+
+.dark .border-\[\#F0F1F2\],
+.dark .border-gray-200,
+.dark .border-gray-200\/50 {
+  border-color: var(--border-subtle) !important;
+}
+
+.dark .shadow-\[0_0_0_2px_\#F0F1F2\] {
+  box-shadow: 0 0 0 2px var(--border-subtle) !important;
+}
+
+/* Window Components */
+.window-btn {
+  @apply w-[12px] h-[12px] rounded-full flex items-center justify-center cursor-pointer transition-colors duration-150 shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12)];
+}
+
+.window-btn:hover {
+  @apply brightness-105;
+}
+
+.window-btn:active {
+  @apply brightness-90;
+}
+
+.window-btn:disabled {
+  @apply cursor-not-allowed opacity-60;
+}
+
+.window-bar {
+  @apply select-none cursor-move;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.window-bar * {
+  pointer-events: none;
+}
+
+.window-bar .window-btn {
+  pointer-events: auto;
+}
+
+.window-content {
+  pointer-events: auto;
+}
+
+/* Draggable items within windows */
+.draggable-item {
+  @apply cursor-move;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.draggable-item:hover {
+  @apply opacity-80;
+}
+
+.draggable-item:active {
+  @apply scale-95 opacity-70;
+}
+
+/* Prevent window drag when interacting with these elements */
+.no-drag {
+  pointer-events: auto;
+}
+
+/* Ensure proper z-index stacking */
+.rnd {
+  @apply relative;
+}
+
+/* Window bounds container */
+.window-bound {
+  @apply pointer-events-none;
+}
+
+.window-bound > * {
+  @apply pointer-events-auto;
+}
+
+/* Fix for react-rnd positioning */
+.react-draggable {
+  @apply transform-gpu;
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Zoe Parker",
+  "username": "you",
+  "role": "Software Developer",
+  "roleHighlight": "Software Developer",
+  "title": "Software Developer | Web & Backend Expert",
+  "email": "you@example.com",
+  "location": "Your location",
+  "avatar": "/shared/profile/bitmoji.png",
+  "summary": {
+    "en": [
+      "I'm a <b>Software Developer</b> with over <b>8 years of experience</b> across <b>Backend</b>, <b>Frontend</b>, and <b>DevOps</b>.",
+      "I help founders, startup CTOs, and teams turn their vision into <b>robust, secure, high-performance</b> systems ready for scale.",
+      "I bring not only technical depth but also <b>strong communication</b> and <b>collaboration</b> skills, working effectively with diverse teams."
+    ],
+    "fr": [
+      "Je suis <b>Développeur Logiciel</b> avec plus de <b>8 ans d'expérience</b> en <b>Backend</b>, <b>Frontend</b> et <b>DevOps</b>.",
+      "J'aide les fondateurs, CTO de startups et équipes à transformer leur vision en systèmes <b>robustes, sécurisés et performants</b>, prêts à passer à l'échelle.",
+      "J'apporte non seulement une expertise technique mais aussi de <b>solides compétences en communication</b> et <b>collaboration</b>, travaillant efficacement avec des équipes diverses."
+    ]
+  },
+  "education": [
+    {
+      "school": "Your University",
+      "period": "2013 - 2017",
+      "field": "Computer Science",
+      "detail": "Edit your education in shared-config/profile.json"
+    }
+  ],
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "Java", "Python"],
+    "frameworks": ["React", "Next.js", "Spring Boot", "Node.js", "Tailwind CSS", "Docker", "Kubernetes"]
+  },
+  "resumeUrl": "",
+  "codeRepoUrl": "",
+  "spotifyEmbedUrl": "https://open.spotify.com/embed/playlist/37i9dQZEVXbLZ52XmnySJg",
+  "currentWork": {
+    "project": "Portfolio OS",
+    "stack": ["React", "TypeScript"],
+    "progress": 75
+  },
+  "tagline": {
+    "en": "Building digital experiences that inspire",
+    "fr": "Créer des expériences numériques qui inspirent"
+  }
+}

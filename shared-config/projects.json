@@ -1,0 +1,433 @@
+[
+  {
+    "id": "portfolio-os",
+    "projectName": "Portfolio OS",
+    "projectColor": "purple",
+    "sector": "Personal Brand & Portfolio",
+    "title": "Software Developer",
+    "startDate": "01/01/2025",
+    "endDate": "04/19/2026",
+    "type": "WEB",
+    "liveLink": "https://example.com",
+    "skills": ["React", "TypeScript", "Next.js", "Accessibility", "Motion Design"],
+    "overviewImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1280&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=1280&q=80"
+    ],
+    "summary": {
+      "en": "Personal portfolio website presenting software projects, technical strengths, and contact channels in a clean, modern experience.",
+      "fr": "Site portfolio personnel présentant les projets logiciels, les points forts techniques et les moyens de contact dans une expérience moderne et épurée."
+    },
+    "caseStudy": {
+      "subtitle": {
+        "en": "A portfolio that feels like an operating system",
+        "fr": "Un portfolio qui ressemble à un système d'exploitation"
+      },
+      "role": "Full Stack Developer",
+      "timeline": "16 months",
+      "status": "Live",
+      "overview": {
+        "en": "Designed and built a portfolio that doubles as an interactive OS experience, featuring macOS and Ubuntu desktop environments. The goal was to stand out from conventional portfolios by offering an immersive, memorable user experience.",
+        "fr": "Conception et développement d'un portfolio qui sert aussi d'expérience OS interactive, avec des environnements de bureau macOS et Ubuntu. L'objectif était de se démarquer des portfolios conventionnels en offrant une expérience utilisateur immersive et mémorable."
+      },
+      "achievements": {
+        "en": [
+          "Built dual desktop environments (macOS + Ubuntu) with authentic window management",
+          "Implemented full i18n support with English and French translations",
+          "Achieved 95+ Lighthouse scores across all categories"
+        ],
+        "fr": [
+          "Construction de deux environnements de bureau (macOS + Ubuntu) avec gestion authentique des fenêtres",
+          "Support i18n complet avec traductions anglais et français",
+          "Scores Lighthouse 95+ dans toutes les catégories"
+        ]
+      },
+      "challenge": {
+        "en": [
+          "Standing out in a sea of template portfolios requires more than just good design — it demands an experience that visitors remember and talk about.",
+          "The challenge was to build a fully interactive desktop OS simulation that runs smoothly in the browser while maintaining fast load times and accessibility standards."
+        ],
+        "fr": [
+          "Se démarquer parmi les portfolios génériques nécessite plus qu'un bon design — il faut une expérience dont les visiteurs se souviennent.",
+          "Le défi était de construire une simulation OS de bureau entièrement interactive qui fonctionne fluidement dans le navigateur tout en maintenant des temps de chargement rapides et les normes d'accessibilité."
+        ]
+      },
+      "solutions": [
+        {
+          "title": { "en": "Window Manager", "fr": "Gestionnaire de fenêtres" },
+          "description": {
+            "en": "Custom window system with drag, resize, minimize, maximize, and focus management",
+            "fr": "Système de fenêtres personnalisé avec glisser, redimensionner, minimiser, maximiser et gestion du focus"
+          },
+          "icon": "monitor"
+        },
+        {
+          "title": { "en": "Dual Themes", "fr": "Double thème" },
+          "description": {
+            "en": "Complete macOS and Ubuntu environments with authentic styling and interactions",
+            "fr": "Environnements macOS et Ubuntu complets avec un style et des interactions authentiques"
+          },
+          "icon": "dashboard"
+        },
+        {
+          "title": { "en": "Performance", "fr": "Performance" },
+          "description": {
+            "en": "Lazy loading, code splitting, and CDN-hosted assets for sub-second load times",
+            "fr": "Chargement différé, découpage de code et assets hébergés sur CDN pour des temps de chargement inférieurs à la seconde"
+          },
+          "icon": "pulse"
+        }
+      ],
+      "metrics": [
+        { "value": "95+", "label": { "en": "LIGHTHOUSE SCORE", "fr": "SCORE LIGHTHOUSE" } },
+        { "value": "<1s", "label": { "en": "LOAD TIME", "fr": "TEMPS DE CHARGEMENT" } },
+        { "value": "2", "label": { "en": "OS THEMES", "fr": "THÈMES OS" } }
+      ]
+    }
+  },
+  {
+    "id": "taskflow",
+    "projectName": "TaskFlow API",
+    "projectColor": "green",
+    "sector": "Productivity SaaS",
+    "title": "Full Stack Developer",
+    "startDate": "03/01/2024",
+    "endDate": "11/01/2025",
+    "type": "API",
+    "skills": ["Go", "PostgreSQL", "Docker", "Redis", "JWT", "gRPC"],
+    "overviewImage": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1280&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1280&q=80"
+    ],
+    "summary": {
+      "en": "A scalable backend API for task management with auth, teams, and real-time updates.",
+      "fr": "Une API backend évolutive pour la gestion des tâches avec authentification, équipes et mises à jour en temps réel."
+    },
+    "caseStudy": {
+      "subtitle": {
+        "en": "Scalable task management infrastructure for distributed teams",
+        "fr": "Infrastructure de gestion des tâches évolutive pour les équipes distribuées"
+      },
+      "role": "Backend Engineer",
+      "timeline": "4 months",
+      "status": "Live",
+      "overview": {
+        "en": "With over 6 years of extensive experience in application integration, I have developed a strong background in authentication and authorization mechanisms. I possess excellent communication and collaboration skills, enabling me to lead and work effectively with diverse teams.",
+        "fr": "Avec plus de 6 ans d'expérience en intégration d'applications, j'ai développé une solide expertise en mécanismes d'authentification et d'autorisation. Je possède d'excellentes compétences en communication et collaboration, me permettant de diriger et travailler efficacement avec des équipes diverses."
+      },
+      "achievements": {
+        "en": [
+          "Managed multiple IAM platforms, including Keycloak, Okta, and MiniOrange.",
+          "Delivered client presentations and demonstrations."
+        ],
+        "fr": ["Gestion de plusieurs plateformes IAM, dont Keycloak, Okta et MiniOrange.", "Présentations et démonstrations client."]
+      },
+      "challenge": {
+        "en": [
+          "The existing monolith was struggling with response times during peak hours, often exceeding 500ms for basic task updates. Database locks were frequent due to inefficient transaction management, leading to data inconsistency.",
+          "We needed to migrate the task-heavy workloads to a specialized microservice that could scale independently and handle asynchronous processing without blocking user-facing operations."
+        ],
+        "fr": [
+          "Le monolithe existant peinait avec les temps de réponse aux heures de pointe, dépassant souvent 500ms pour les mises à jour basiques. Les verrous de base de données étaient fréquents en raison d'une gestion inefficace des transactions.",
+          "Nous devions migrer les charges de travail lourdes vers un microservice spécialisé pouvant évoluer indépendamment et gérer le traitement asynchrone sans bloquer les opérations utilisateur."
+        ]
+      },
+      "solutions": [
+        {
+          "title": { "en": "Authentication", "fr": "Authentification" },
+          "description": {
+            "en": "Implemented secure JWT-based auth with automatic token refreshing and role-based permissions.",
+            "fr": "Authentification JWT sécurisée avec rafraîchissement automatique des tokens et permissions basées sur les rôles."
+          },
+          "icon": "shield"
+        },
+        {
+          "title": { "en": "Task Queue", "fr": "File de tâches" },
+          "description": {
+            "en": "Leveraged Redis as a message broker for a distributed task worker system to process heavy jobs.",
+            "fr": "Utilisation de Redis comme broker de messages pour un système distribué de traitement des tâches lourdes."
+          },
+          "icon": "backend"
+        },
+        {
+          "title": { "en": "Real-time Sync", "fr": "Sync temps réel" },
+          "description": {
+            "en": "Integrated WebSockets for live status updates across all connected team members instantly.",
+            "fr": "Intégration de WebSockets pour les mises à jour en temps réel sur tous les membres connectés."
+          },
+          "icon": "pulse"
+        }
+      ],
+      "metrics": [
+        { "value": "99.9%", "label": { "en": "UPTIME SLA", "fr": "SLA DISPONIBILITÉ" } },
+        { "value": "<50ms", "label": { "en": "RESPONSE TIME", "fr": "TEMPS DE RÉPONSE" } },
+        { "value": "10k+", "label": { "en": "DAILY TASKS", "fr": "TÂCHES QUOTIDIENNES" } }
+      ]
+    }
+  },
+  {
+    "id": "insight-board",
+    "projectName": "Insight Dashboard",
+    "projectColor": "blue",
+    "sector": "Analytics Platform",
+    "title": "Backend Engineer",
+    "startDate": "08/01/2023",
+    "endDate": "02/01/2025",
+    "type": "DASHBOARD",
+    "skills": ["TypeScript", "Next.js", "Kubernetes", "Terraform", "PostgreSQL"],
+    "overviewImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1280&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1280&q=80"
+    ],
+    "summary": {
+      "en": "A scalable backend API for task management with auth, teams, and real-time updates.",
+      "fr": "Une API backend évolutive pour la gestion des tâches avec authentification, équipes et mises à jour en temps réel."
+    },
+    "caseStudy": {
+      "subtitle": {
+        "en": "Real-time analytics for product teams and stakeholders",
+        "fr": "Analytique en temps réel pour les équipes produit et parties prenantes"
+      },
+      "role": "Backend Engineer",
+      "timeline": "18 months",
+      "status": "Live",
+      "overview": {
+        "en": "Built a comprehensive analytics dashboard enabling product teams to track usage patterns, monitor business KPIs, and generate scheduled reports. The platform serves multiple stakeholders with role-based access controls.",
+        "fr": "Construction d'un tableau de bord analytique complet permettant aux équipes produit de suivre les habitudes d'utilisation, surveiller les KPI métier et générer des rapports planifiés."
+      },
+      "achievements": {
+        "en": [
+          "Designed a real-time data pipeline processing 1M+ events daily",
+          "Built role-based dashboards serving 5 different stakeholder groups",
+          "Implemented automated PDF report generation and email delivery"
+        ],
+        "fr": [
+          "Conception d'un pipeline de données temps réel traitant 1M+ événements par jour",
+          "Tableaux de bord par rôle pour 5 groupes de parties prenantes différents",
+          "Génération automatique de rapports PDF et envoi par email"
+        ]
+      },
+      "challenge": {
+        "en": [
+          "Product and business teams were using disconnected spreadsheets to track KPIs, leading to stale data and conflicting metrics across departments.",
+          "We needed a unified analytics platform that could ingest data from multiple sources, process it in near real-time, and present actionable insights through intuitive dashboards."
+        ],
+        "fr": [
+          "Les équipes produit et métier utilisaient des feuilles de calcul déconnectées pour suivre les KPI, menant à des données périmées et des métriques conflictuelles.",
+          "Nous avions besoin d'une plateforme analytique unifiée capable d'ingérer des données de sources multiples et les présenter à travers des tableaux de bord intuitifs."
+        ]
+      },
+      "solutions": [
+        {
+          "title": { "en": "Data Pipeline", "fr": "Pipeline de données" },
+          "description": {
+            "en": "Event-driven ingestion pipeline with Kafka for reliable, ordered data processing at scale.",
+            "fr": "Pipeline d'ingestion événementiel avec Kafka pour un traitement fiable et ordonné à grande échelle."
+          },
+          "icon": "backend"
+        },
+        {
+          "title": { "en": "Visual Builder", "fr": "Constructeur visuel" },
+          "description": {
+            "en": "Drag-and-drop dashboard builder allowing non-technical users to create custom views.",
+            "fr": "Constructeur de tableaux de bord glisser-déposer pour les utilisateurs non techniques."
+          },
+          "icon": "dashboard"
+        },
+        {
+          "title": { "en": "Auto Reports", "fr": "Rapports auto" },
+          "description": {
+            "en": "Scheduled PDF report generation with email delivery and Slack integration.",
+            "fr": "Génération de rapports PDF planifiés avec envoi par email et intégration Slack."
+          },
+          "icon": "chart"
+        }
+      ],
+      "metrics": [
+        { "value": "1M+", "label": { "en": "DAILY EVENTS", "fr": "ÉVÉNEMENTS/JOUR" } },
+        { "value": "<2s", "label": { "en": "QUERY TIME", "fr": "TEMPS DE REQUÊTE" } },
+        { "value": "50+", "label": { "en": "DASHBOARDS", "fr": "TABLEAUX DE BORD" } }
+      ]
+    }
+  },
+  {
+    "id": "studio-kit",
+    "projectName": "Studio Kit",
+    "projectColor": "orange",
+    "sector": "Design System",
+    "title": "Frontend Engineer",
+    "startDate": "02/01/2022",
+    "endDate": "07/01/2023",
+    "type": "WEB",
+    "skills": ["React", "TypeScript", "OpenAI", "Docker", "Azure"],
+    "overviewImage": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1280&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1280&q=80"
+    ],
+    "summary": {
+      "en": "Design system and documentation hub built to keep UI components consistent across multiple software products.",
+      "fr": "Système de design et hub de documentation conçus pour garantir la cohérence des composants UI sur plusieurs produits logiciels."
+    },
+    "caseStudy": {
+      "subtitle": {
+        "en": "Unified design system for multi-product consistency",
+        "fr": "Système de design unifié pour la cohérence multi-produits"
+      },
+      "role": "Frontend Engineer",
+      "timeline": "17 months",
+      "status": "Live",
+      "overview": {
+        "en": "Created a comprehensive design system and component library that standardizes UI patterns across 4 different products. Includes interactive documentation, automated visual regression testing, and a Figma-to-code pipeline.",
+        "fr": "Création d'un système de design complet et d'une bibliothèque de composants standardisant les patterns UI sur 4 produits différents. Inclut une documentation interactive, des tests de régression visuels automatisés et un pipeline Figma-vers-code."
+      },
+      "achievements": {
+        "en": [
+          "Reduced UI development time by 40% across all product teams",
+          "Built 120+ reusable components with full accessibility compliance",
+          "Automated visual regression testing with Chromatic CI integration"
+        ],
+        "fr": [
+          "Réduction de 40% du temps de développement UI pour toutes les équipes",
+          "Construction de 120+ composants réutilisables avec conformité accessibilité complète",
+          "Tests de régression visuels automatisés avec intégration Chromatic CI"
+        ]
+      },
+      "challenge": {
+        "en": [
+          "Four product teams were independently building similar UI components, leading to inconsistent user experiences and duplicated effort across the organization.",
+          "We needed a shared design system that would enforce visual consistency while remaining flexible enough for each product's unique requirements."
+        ],
+        "fr": [
+          "Quatre équipes produit construisaient indépendamment des composants UI similaires, menant à des expériences incohérentes et des efforts dupliqués.",
+          "Nous avions besoin d'un système de design partagé qui impose la cohérence visuelle tout en restant flexible pour les besoins uniques de chaque produit."
+        ]
+      },
+      "solutions": [
+        {
+          "title": { "en": "Component Lib", "fr": "Lib composants" },
+          "description": {
+            "en": "Tree-shakeable React component library with TypeScript, themed tokens, and full a11y.",
+            "fr": "Bibliothèque de composants React tree-shakeable avec TypeScript, tokens thématiques et accessibilité complète."
+          },
+          "icon": "code"
+        },
+        {
+          "title": { "en": "Doc Portal", "fr": "Portail doc" },
+          "description": {
+            "en": "Interactive Storybook-based documentation with live code examples and design guidelines.",
+            "fr": "Documentation interactive basée sur Storybook avec exemples de code en direct et guidelines de design."
+          },
+          "icon": "monitor"
+        },
+        {
+          "title": { "en": "Visual Testing", "fr": "Tests visuels" },
+          "description": {
+            "en": "Automated screenshot comparisons on every PR to catch unintended visual regressions.",
+            "fr": "Comparaisons de captures d'écran automatisées sur chaque PR pour détecter les régressions visuelles."
+          },
+          "icon": "shield"
+        }
+      ],
+      "metrics": [
+        { "value": "120+", "label": { "en": "COMPONENTS", "fr": "COMPOSANTS" } },
+        { "value": "40%", "label": { "en": "FASTER DEV", "fr": "DEV PLUS RAPIDE" } },
+        { "value": "4", "label": { "en": "PRODUCTS", "fr": "PRODUITS" } }
+      ]
+    }
+  },
+  {
+    "id": "nimbus-ai",
+    "projectName": "Nimbus AI",
+    "projectColor": "red",
+    "sector": "AI Assistant Platform",
+    "title": "AI Engineer",
+    "startDate": "05/01/2024",
+    "endDate": "03/01/2026",
+    "type": "WEB",
+    "skills": ["Python", "OpenAI", "Next.js", "PostgreSQL", "Redis"],
+    "overviewImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1280&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1280&q=80",
+      "https://images.unsplash.com/photo-1684163797408-21ad7b89f0e8?auto=format&fit=crop&w=1280&q=80"
+    ],
+    "summary": {
+      "en": "Conversational AI assistant for teams — context-aware chat, document grounding, and workflow shortcuts wired into the tools they already use.",
+      "fr": "Assistant IA conversationnel pour les équipes — chat contextuel, ancrage documentaire et raccourcis de workflow connectés aux outils déjà utilisés."
+    },
+    "caseStudy": {
+      "subtitle": {
+        "en": "Context-aware AI assistant integrated into team workflows",
+        "fr": "Assistant IA contextuel intégré dans les workflows d'équipe"
+      },
+      "role": "AI Engineer",
+      "timeline": "22 months",
+      "status": "Live",
+      "overview": {
+        "en": "Designed and built an AI-powered assistant that integrates directly into existing team tools. Features include document-grounded conversations, automated workflow triggers, and multi-model orchestration for optimal response quality.",
+        "fr": "Conception et développement d'un assistant IA s'intégrant directement dans les outils d'équipe existants. Conversations ancrées sur les documents, déclencheurs de workflow automatisés et orchestration multi-modèles."
+      },
+      "achievements": {
+        "en": [
+          "Achieved 94% user satisfaction through iterative prompt engineering",
+          "Reduced team response time to internal queries by 60%",
+          "Integrated with Slack, Notion, and Jira for seamless workflows"
+        ],
+        "fr": [
+          "94% de satisfaction utilisateur grâce à l'ingénierie de prompts itérative",
+          "Réduction de 60% du temps de réponse aux requêtes internes",
+          "Intégration avec Slack, Notion et Jira pour des workflows fluides"
+        ]
+      },
+      "challenge": {
+        "en": [
+          "Teams were spending hours searching through documentation, Slack threads, and Notion pages to find answers to recurring questions, slowing down onboarding and daily operations.",
+          "We needed an AI assistant that could understand organizational context, ground its responses in verified documents, and seamlessly integrate into the tools teams already use daily."
+        ],
+        "fr": [
+          "Les équipes passaient des heures à chercher dans la documentation, les fils Slack et les pages Notion pour trouver des réponses aux questions récurrentes.",
+          "Nous avions besoin d'un assistant IA capable de comprendre le contexte organisationnel et s'intégrer dans les outils quotidiens des équipes."
+        ]
+      },
+      "solutions": [
+        {
+          "title": { "en": "RAG Pipeline", "fr": "Pipeline RAG" },
+          "description": {
+            "en": "Retrieval-augmented generation with vector search for accurate, document-grounded responses.",
+            "fr": "Génération augmentée par récupération avec recherche vectorielle pour des réponses précises et ancrées."
+          },
+          "icon": "cloud"
+        },
+        {
+          "title": { "en": "Multi-Model", "fr": "Multi-modèle" },
+          "description": {
+            "en": "Intelligent routing between models based on query complexity and cost optimization.",
+            "fr": "Routage intelligent entre modèles basé sur la complexité des requêtes et l'optimisation des coûts."
+          },
+          "icon": "server"
+        },
+        {
+          "title": { "en": "Tool Integrations", "fr": "Intégrations" },
+          "description": {
+            "en": "Native plugins for Slack, Notion, and Jira with bi-directional data sync.",
+            "fr": "Plugins natifs pour Slack, Notion et Jira avec synchronisation bidirectionnelle des données."
+          },
+          "icon": "api"
+        }
+      ],
+      "metrics": [
+        { "value": "94%", "label": { "en": "SATISFACTION", "fr": "SATISFACTION" } },
+        { "value": "60%", "label": { "en": "TIME SAVED", "fr": "TEMPS ÉCONOMISÉ" } },
+        { "value": "3", "label": { "en": "INTEGRATIONS", "fr": "INTÉGRATIONS" } }
+      ]
+    }
+  }
+]

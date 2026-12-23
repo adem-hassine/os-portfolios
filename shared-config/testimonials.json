@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "image": "clients/reinhard.jpg",
+    "name": { "en": "Alex Morgan", "fr": "Alex Morgan" },
+    "company": { "en": "Northstar Studio", "fr": "Northstar Studio" },
+    "title": { "en": "Product Owner", "fr": "Product Owner" },
+    "country": { "en": "United States", "fr": "États-Unis" },
+    "countryCode": "US",
+    "testimonial": {
+      "en": "The delivery was fast, the communication was clear, and every detail was handled professionally. The final result matched the brief perfectly and was easy to launch.",
+      "fr": "La livraison a été rapide, la communication claire et chaque détail a été géré de manière professionnelle. Le résultat final correspondait parfaitement au brief et a été facile à mettre en ligne."
+    }
+  },
+  {
+    "id": 2,
+    "image": "clients/abdulrahman.jpg",
+    "name": { "en": "Jamie Carter", "fr": "Jamie Carter" },
+    "company": { "en": "Bluebird Labs", "fr": "Bluebird Labs" },
+    "title": { "en": "Operations Manager", "fr": "Responsable des opérations" },
+    "country": { "en": "Canada", "fr": "Canada" },
+    "countryCode": "CA",
+    "testimonial": {
+      "en": "A smooth, collaborative experience from start to finish. The work was organized, thoughtful, and delivered with a level of polish that made review easy.",
+      "fr": "Une collaboration fluide du début à la fin. Le travail était structuré, réfléchi et livré avec un niveau de finition qui a rendu la relecture très simple."
+    }
+  },
+  {
+    "id": 3,
+    "image": "clients/micaela.jpg",
+    "name": { "en": "Sophie Bennett", "fr": "Sophie Bennett" },
+    "company": { "en": "Pixel Avenue", "fr": "Pixel Avenue" },
+    "title": { "en": "Founder", "fr": "Fondatrice" },
+    "country": { "en": "United Kingdom", "fr": "Royaume-Uni" },
+    "countryCode": "GB",
+    "testimonial": {
+      "en": "The collaboration felt effortless. Ideas were translated into a clean implementation quickly, and the end result looked better than expected.",
+      "fr": "La collaboration a été très fluide. Les idées ont été transformées rapidement en une implémentation propre, et le résultat final était meilleur que prévu."
+    }
+  },
+  {
+    "id": 4,
+    "image": "clients/vishal.jpg",
+    "name": { "en": "Noah Walker", "fr": "Noah Walker" },
+    "company": { "en": "Summit Forge", "fr": "Summit Forge" },
+    "title": { "en": "Engineering Lead", "fr": "Lead Engineering" },
+    "country": { "en": "Germany", "fr": "Allemagne" },
+    "countryCode": "DE",
+    "testimonial": {
+      "en": "Reliable, responsive, and consistent throughout the project. The outcome was stable, well-structured, and delivered on schedule.",
+      "fr": "Fiable, réactif et constant tout au long du projet. Le résultat était stable, bien structuré et livré dans les délais."
+    }
+  }
+]

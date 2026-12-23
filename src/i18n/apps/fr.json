@@ -1,0 +1,234 @@
+{
+  "catalog": {
+    "home": {
+      "title": "Accueil",
+      "description": "Page d’accueil avec présentation et compétences",
+      "keywords": "accueil|||à propos|||compétences|||expérience"
+    },
+    "projects": {
+      "title": "Projets",
+      "description": "Consultez des projets détaillés et des études de cas",
+      "keywords": "projets|||travail|||portfolio|||études de cas"
+    },
+    "project_details": {
+      "title": "Détails du projet",
+      "description": "Consultez des projets détaillés et des études de cas",
+      "keywords": "projets|||travail|||portfolio|||études de cas"
+    },
+    "safari": {
+      "title": "Safari",
+      "description": "Navigateur web pour explorer Internet",
+      "keywords": "navigateur|||web|||internet|||recherche"
+    },
+    "facetime": {
+      "title": "FaceTime",
+      "description": "Application d’appel vidéo et caméra",
+      "keywords": "vidéo|||caméra|||appel|||webcam"
+    },
+    "vscode": {
+      "title": "VSCode",
+      "description": "Ouvrez des dépôts GitHub dans une expérience web type VS Code",
+      "keywords": "vscode|||github|||github1s|||dépôt|||code"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contactez-moi pour des collaborations et des projets",
+      "keywords": "contact|||email|||recrutement|||collaboration"
+    },
+    "computer": {
+      "title": "Mon ordinateur",
+      "description": "Cliquez pour explorer... oups, ça peut arriver !",
+      "keywords": "ordinateur|||système|||informations|||gestion des fichiers"
+    },
+    "terminal": {
+      "title": "Terminal",
+      "description": "Interface en ligne de commande pour interagir avec le système",
+      "keywords": "commande|||cli|||système|||développeur"
+    },
+    "launchpad": {
+      "title": "Launchpad",
+      "description": "Lanceur et organisateur d’applications",
+      "keywords": "launchpad|||application|||lanceur|||organisateur"
+    },
+    "bin": {
+      "title": "Corbeille",
+      "description": "Une corbeille pour les idées abandonnées et le désordre mental",
+      "keywords": "corbeille|||recyclage|||poubelle|||supprimer"
+    },
+    "music": {
+      "title": "Musique",
+      "description": "Lecteur musical avec playlists, contrôles et morceaux favoris partagés",
+      "keywords": "audio|||lecteur|||chansons|||playlist"
+    },
+    "game2048": {
+      "title": "2048",
+      "description": "Faites glisser les tuiles, fusionnez les nombres identiques et atteignez la tuile 2048",
+      "keywords": "jeu|||2048|||puzzle|||tuiles|||arcade"
+    },
+    "upwork": {
+      "title": "Upwork",
+      "description": "Profil sur plateforme de freelance professionnelle",
+      "keywords": "freelance|||travail|||recrutement|||professionnel"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "description": "Réseau professionnel et profil de carrière",
+      "keywords": "professionnel|||réseau|||carrière|||business"
+    },
+    "github": {
+      "title": "Github",
+      "description": "Dépôts de code et projets de développement",
+      "keywords": "code|||développement|||projets|||dépôts"
+    },
+    "malt": {
+      "title": "Malt",
+      "description": "Profil sur plateforme de freelance européenne",
+      "keywords": "freelance|||travail|||recrutement|||professionnel"
+    },
+    "whatsapp": {
+      "title": "Whatsapp",
+      "description": "Messagerie instantanée et communication",
+      "keywords": "contact|||message|||communication"
+    },
+    "instagram": {
+      "title": "Instagram",
+      "description": "Photos personnelles et contenu créatif",
+      "keywords": "photos|||créatif|||contenu|||personnel"
+    },
+    "twitter": {
+      "title": "Twitter",
+      "description": "Actualités sociales et profil public",
+      "keywords": "social|||actualités|||profil|||réseau"
+    },
+    "facebook": {
+      "title": "Facebook",
+      "description": "Photos personnelles et contenu créatif",
+      "keywords": "photos|||créatif|||contenu|||personnel"
+    }
+  },
+  "ui": {
+    "finder": "Finder",
+    "separator": "Séparateur",
+    "category": {
+      "portfolio": "Composant portfolio",
+      "social": "Réseau social",
+      "macos": "Composant MacOS",
+      "default": "Application"
+    },
+    "apple": {
+      "about": "À propos de ce Mac",
+      "sleep": "Veille",
+      "restart": "Redémarrer...",
+      "shutdown": "Éteindre...",
+      "logout": "Se déconnecter de {{name}}..."
+    },
+    "spotlight": {
+      "placeholder": "Rechercher des applications, fichiers et plus...",
+      "external": "Externe",
+      "noResultsTitle": "Aucun résultat",
+      "noResultsHint": "Essayez \"accueil\", \"projets\" ou \"contact\"",
+      "title": "Recherche Spotlight",
+      "subtitle": "Recherchez des applications, fichiers et plus",
+      "hint": "Utilisez ↑↓ pour naviguer, Entrée pour sélectionner, Échap pour fermer"
+    },
+    "launchpad": {
+      "searchPlaceholder": "Rechercher"
+    },
+    "calendar": {
+      "title": "Calendrier",
+      "today": "Aujourd’hui",
+      "previousMonth": "Mois précédent",
+      "nextMonth": "Mois suivant"
+    },
+    "simpleContact": {
+      "title": "Entrer en contact",
+      "subtitle": "Vous avez un projet en tête ? Discutons de la façon de lui donner vie"
+    },
+    "login": {
+      "continue": "Appuyez sur la flèche pour continuer",
+      "prompt": "Touch ID ou entrez le mot de passe"
+    },
+    "error": {
+      "title": ":Erreur 404",
+      "intro": "Une erreur s’est produite. Pour continuer :",
+      "restartWebsite": "Appuyez sur le bouton 'Redémarrer le site'.",
+      "restartComputer": "Appuyez sur CTRL+ALT+SUPPR pour redémarrer votre ordinateur. Si vous faites cela, vous perdrez toutes les informations non sauvegardées dans les applications ouvertes.",
+      "button": "Redémarrer le site"
+    },
+    "facetime": {
+      "liveHint": "La caméra est active — cliquez sur \"Prendre une photo\" pour capturer",
+      "capturedAlt": "Photo capturée",
+      "actions": {
+        "retake": "Reprendre",
+        "takePicture": "Prendre une photo",
+        "savePicture": "Enregistrer la photo"
+      },
+      "sidebar": {
+        "recent": "Récents ({{count}})",
+        "noSavedPictures": "Aucune photo enregistrée pour le moment",
+        "linkTitle": "Lien FaceTime",
+        "linkSubtitle": "FaceTime · {{time}}"
+      },
+      "permission": {
+        "deniedTitle": "Accès caméra refusé",
+        "noCameraTitle": "Aucune caméra détectée",
+        "errorTitle": "Erreur caméra",
+        "requiredTitle": "Autorisation caméra requise",
+        "deniedMessage": "FaceTime a besoin d’accéder à la caméra. Activez-la dans les paramètres du navigateur puis rechargez.",
+        "noCameraMessage": "Aucune webcam détectée. Connectez une caméra et réessayez, ou utilisez un appareil avec caméra.",
+        "errorMessage": "Impossible d’accéder à la caméra. Vérifiez qu’aucune autre application ne l’utilise puis réessayez.",
+        "requiredMessage": "FaceTime a besoin d’accéder à votre caméra pour prendre des photos. Cliquez ci-dessous pour autoriser.",
+        "requesting": "Demande en cours…",
+        "tryAgain": "Réessayer",
+        "allow": "Autoriser l’accès à la caméra",
+        "reload": "Recharger la page"
+      }
+    },
+    "music": {
+      "live": "En direct",
+      "mute": "Couper le son",
+      "unmute": "Rétablir le son",
+      "previous": "Piste précédente",
+      "next": "Piste suivante",
+      "play": "Lire",
+      "pause": "Pause"
+    },
+    "game2048": {
+      "tagline": "Combinez les tuiles, atteignez 2048 !",
+      "score": "Score",
+      "best": "Record",
+      "newGame": "Nouvelle partie",
+      "undo": "Annuler",
+      "instructions": "Utilisez les flèches ou WASD pour déplacer",
+      "win": "Bravo !",
+      "over": "Partie terminée",
+      "keepPlaying": "Continuer",
+      "tryAgain": "Réessayer"
+    },
+    "vscode": {
+      "title": "VSCode"
+    },
+    "controlCenter": {
+      "title": "Centre de contrôle",
+      "display": "Affichage",
+      "appearance": "Apparence",
+      "themeLight": "Clair",
+      "themeDark": "Sombre",
+      "themeSystem": "Auto",
+      "switchToLight": "Passer en mode clair",
+      "switchToDark": "Passer en mode sombre"
+    },
+    "contact": {
+      "title": "Formulaire de Contact",
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "namePlaceholder": "Votre nom",
+      "emailPlaceholder": "votre.email@exemple.com",
+      "messagePlaceholder": "Votre message ici...",
+      "sendButton": "Envoyer le Message",
+      "successMessage": "Merci ! Votre message a été envoyé avec succès.",
+      "errorMessage": "Oups ! Quelque chose s'est mal passé. Veuillez réessayer."
+    }
+  }
+}

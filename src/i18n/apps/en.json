@@ -1,0 +1,234 @@
+{
+  "catalog": {
+    "home": {
+      "title": "Home",
+      "description": "Home page with about section and skills",
+      "keywords": "home|||about|||skills|||experience"
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "View detailed project portfolio and case studies",
+      "keywords": "projects|||work|||portfolio|||case studies"
+    },
+    "project_details": {
+      "title": "Project Details",
+      "description": "View detailed project portfolio and case studies",
+      "keywords": "projects|||work|||portfolio|||case studies"
+    },
+    "safari": {
+      "title": "Safari",
+      "description": "Web browser for exploring the internet",
+      "keywords": "browser|||web|||internet|||search"
+    },
+    "facetime": {
+      "title": "FaceTime",
+      "description": "Video calling and camera application",
+      "keywords": "video|||camera|||call|||webcam"
+    },
+    "vscode": {
+      "title": "VSCode",
+      "description": "Open GitHub repositories with a VS Code-like web experience",
+      "keywords": "vscode|||github|||github1s|||repository|||code"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch for collaborations and projects",
+      "keywords": "contact|||email|||hire|||collaboration"
+    },
+    "computer": {
+      "title": "My Computer",
+      "description": "Click to explore... oops might happen!",
+      "keywords": "computer|||system|||information|||file management"
+    },
+    "terminal": {
+      "title": "Terminal",
+      "description": "Command line interface for system interaction",
+      "keywords": "command|||cli|||system|||developer"
+    },
+    "launchpad": {
+      "title": "Launchpad",
+      "description": "Application launcher and organizer",
+      "keywords": "launchpad|||application|||launcher|||organizer"
+    },
+    "bin": {
+      "title": "Recycle Bin",
+      "description": "A recycle bin for discarded thoughts and mental clutter",
+      "keywords": "bin|||recycle|||trash|||delete"
+    },
+    "music": {
+      "title": "Music",
+      "description": "Music player with playlists, controls, and shared favorite tracks",
+      "keywords": "audio|||player|||songs|||playlist"
+    },
+    "game2048": {
+      "title": "2048",
+      "description": "Slide tiles, merge matching numbers, and reach the 2048 tile",
+      "keywords": "game|||2048|||puzzle|||tiles|||arcade"
+    },
+    "upwork": {
+      "title": "Upwork",
+      "description": "Professional freelancing platform profile",
+      "keywords": "freelance|||work|||hire|||professional"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "description": "Professional networking and career profile",
+      "keywords": "professional|||network|||career|||business"
+    },
+    "github": {
+      "title": "Github",
+      "description": "Code repositories and development projects",
+      "keywords": "code|||development|||projects|||repositories"
+    },
+    "malt": {
+      "title": "Malt",
+      "description": "European freelancing platform profile",
+      "keywords": "freelance|||work|||hire|||professional"
+    },
+    "whatsapp": {
+      "title": "Whatsapp",
+      "description": "Instant messaging and communication",
+      "keywords": "contact|||message|||communication"
+    },
+    "instagram": {
+      "title": "Instagram",
+      "description": "Personal photos and creative content",
+      "keywords": "photos|||creative|||content|||personal"
+    },
+    "twitter": {
+      "title": "Twitter",
+      "description": "Social updates and public profile",
+      "keywords": "social|||updates|||profile|||network"
+    },
+    "facebook": {
+      "title": "Facebook",
+      "description": "Personal photos and creative content",
+      "keywords": "photos|||creative|||content|||personal"
+    }
+  },
+  "ui": {
+    "finder": "Finder",
+    "separator": "Separator",
+    "category": {
+      "portfolio": "Portfolio Component",
+      "social": "Social Network",
+      "macos": "MacOS Component",
+      "default": "Application"
+    },
+    "apple": {
+      "about": "About This Mac",
+      "sleep": "Sleep",
+      "restart": "Restart...",
+      "shutdown": "Shut Down...",
+      "logout": "Log Out {{name}}..."
+    },
+    "spotlight": {
+      "placeholder": "Search applications, files, and more...",
+      "external": "External",
+      "noResultsTitle": "No results found",
+      "noResultsHint": "Try searching for \"home\", \"projects\", or \"contact\"",
+      "title": "Spotlight Search",
+      "subtitle": "Search for applications, files, and more",
+      "hint": "Use ↑↓ to navigate, Enter to select, ESC to close"
+    },
+    "launchpad": {
+      "searchPlaceholder": "Search"
+    },
+    "calendar": {
+      "title": "Calendar",
+      "today": "Today",
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month"
+    },
+    "simpleContact": {
+      "title": "Get in Touch",
+      "subtitle": "Have a project in mind? Let’s chat about how we can bring it to life"
+    },
+    "login": {
+      "continue": "Press the arrow button to continue",
+      "prompt": "Touch ID or Enter Password"
+    },
+    "error": {
+      "title": ":Error 404",
+      "intro": "An error has occurred. To continue:",
+      "restartWebsite": "Press the 'Restart Website' button.",
+      "restartComputer": "Press CTRL+ALT+DEL to restart your computer. If you do this, you will lose any unsaved information in all open applications.",
+      "button": "Restart Website"
+    },
+    "facetime": {
+      "liveHint": "Camera is live — click \"Take a Picture\" to capture",
+      "capturedAlt": "Captured photo",
+      "actions": {
+        "retake": "Retake",
+        "takePicture": "Take a Picture",
+        "savePicture": "Save Picture"
+      },
+      "sidebar": {
+        "recent": "Recent ({{count}})",
+        "noSavedPictures": "No saved pictures yet",
+        "linkTitle": "FaceTime Link",
+        "linkSubtitle": "FaceTime · {{time}}"
+      },
+      "permission": {
+        "deniedTitle": "Camera Access Denied",
+        "noCameraTitle": "No Camera Detected",
+        "errorTitle": "Camera Error",
+        "requiredTitle": "Camera Permission Required",
+        "deniedMessage": "FaceTime needs camera access. Please enable it in your browser settings and reload.",
+        "noCameraMessage": "No webcam was found. Connect a camera and try again, or use a device with an available camera.",
+        "errorMessage": "Could not access camera. Make sure no other app is using it, then try again.",
+        "requiredMessage": "FaceTime needs access to your camera to take pictures. Click below to allow.",
+        "requesting": "Requesting…",
+        "tryAgain": "Try Again",
+        "allow": "Allow Camera Access",
+        "reload": "Reload Page"
+      }
+    },
+    "music": {
+      "live": "Live",
+      "mute": "Mute",
+      "unmute": "Unmute",
+      "previous": "Previous track",
+      "next": "Next track",
+      "play": "Play",
+      "pause": "Pause"
+    },
+    "game2048": {
+      "tagline": "Join the tiles, reach 2048!",
+      "score": "Score",
+      "best": "Best",
+      "newGame": "New Game",
+      "undo": "Undo",
+      "instructions": "Use arrow keys or WASD to move",
+      "win": "You Win!",
+      "over": "Game Over",
+      "keepPlaying": "Keep Going",
+      "tryAgain": "Try Again"
+    },
+    "vscode": {
+      "title": "VSCode"
+    },
+    "controlCenter": {
+      "title": "Control Center",
+      "display": "Display",
+      "appearance": "Appearance",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "Auto",
+      "switchToLight": "Switch to light mode",
+      "switchToDark": "Switch to dark mode"
+    },
+    "contact": {
+      "title": "Contact Form",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "namePlaceholder": "Zoe Parker",
+      "emailPlaceholder": "your.email@example.com",
+      "messagePlaceholder": "Your message here...",
+      "sendButton": "Send Message",
+      "successMessage": "Thank you! Your message has been sent successfully.",
+      "errorMessage": "Oops! Something went wrong. Please try again."
+    }
+  }
+}

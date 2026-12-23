@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "en": "Frontend Architecture Certificate",
+      "fr": "Certificat d’Architecture Frontend"
+    },
+    "description": {
+      "en": "Covers responsive design systems, accessibility, reusable components, and modern frontend architecture for polished software products.",
+      "fr": "Couvre les systèmes de design responsifs, l’accessibilité, les composants réutilisables et l’architecture frontend moderne pour des produits logiciels soignés."
+    },
+    "badge": "FE"
+  },
+  {
+    "id": 2,
+    "title": {
+      "en": "Backend Delivery Certificate",
+      "fr": "Certificat de Livraison Backend"
+    },
+    "description": {
+      "en": "Recognizes practical work on APIs, data models, testing, authentication flows, and scalable backend services using Java and Spring Boot.",
+      "fr": "Reconnaît le travail pratique sur les API, les modèles de données, les tests, les flux d’authentification et les services backend scalables avec Java et Spring Boot."
+    },
+    "badge": "BE"
+  },
+  {
+    "id": 3,
+    "title": {
+      "en": "Cloud & DevOps Certificate",
+      "fr": "Certificat Cloud & DevOps"
+    },
+    "description": {
+      "en": "Highlights containerization, CI/CD, deployment pipelines, and cloud-ready delivery practices for modern web applications.",
+      "fr": "Met en avant la conteneurisation, le CI/CD, les pipelines de déploiement et les pratiques de livraison prêtes pour le cloud."
+    },
+    "badge": "CD"
+  }
+]

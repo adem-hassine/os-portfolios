@@ -1,0 +1,80 @@
+[
+  {
+    "title": "Frontend",
+    "technologies": "React, Angular, TypeScript, JavaScript, Primefaces, JSP, JSF",
+    "image": "services/front.webp",
+    "description": {
+      "en": "Modern UI integration with REST/GraphQL APIs.",
+      "fr": "Intégration d’interfaces modernes avec des API REST/GraphQL."
+    },
+    "cover": "/shared/services/service-1.webp"
+  },
+  {
+    "title": "Backend",
+    "technologies": "Java (8-23), Spring Boot, Python, Quart, Quarkus, Maven, Gradle",
+    "image": "services/back.webp",
+    "description": {
+      "en": "Scalable APIs, microservices & secure architectures.",
+      "fr": "API scalables, microservices et architectures sécurisées."
+    },
+    "cover": "/shared/services/service-2.webp"
+  },
+  {
+    "title": "Databases",
+    "technologies": "MySQL,Oracle DB,SQL Server,Neo4J, PostgreSQL, MongoDB, Elasticsearch",
+    "image": "services/database.webp",
+    "description": {
+      "en": "Data modeling, ETL pipelines & business intelligence.",
+      "fr": "Modélisation de données, pipelines ETL et informatique décisionnelle."
+    },
+    "cover": "/shared/services/service-3.webp"
+  },
+  {
+    "title": "DevOps & Cloud",
+    "technologies": "Docker, Docker Swarm, Kubernetes,Azure, AWS, CI/CD",
+    "image": "services/cloud.webp",
+    "description": {
+      "en": "CI/CD pipelines, containers & cloud infrastructure.",
+      "fr": "Pipelines CI/CD, conteneurs et infrastructure cloud."
+    },
+    "cover": "/shared/services/service-4.webp"
+  },
+  {
+    "title": "Messaging & Caching",
+    "technologies": "Kafka, Redis, Spring Integration",
+    "image": "services/chat.webp",
+    "description": {
+      "en": "Event streaming, queues & low-latency caching.",
+      "fr": "Flux d’événements, files d’attente et cache à faible latence."
+    },
+    "cover": "/shared/services/service-5.webp"
+  },
+  {
+    "title": "Identity & Security",
+    "technologies": "Keycloak, Azure AD, OAuth2.0, OIDC, SAML, MiniOrange, SharePoint, Okta, Spring Security, SharePoint",
+    "image": "services/security.webp",
+    "description": {
+      "en": "SSO, OAuth2/OIDC & hardened access control.",
+      "fr": "SSO, OAuth2/OIDC et contrôle d’accès renforcé."
+    },
+    "cover": "/shared/services/service-6.webp"
+  },
+  {
+    "title": "AI",
+    "technologies": "N8N, MemOS, LiteLLM, Vector DB, Embeddings, Ollama, RAG, Prompt Engineering",
+    "image": "services/ai.webp",
+    "description": {
+      "en": "RAG pipelines, embeddings & LLM-powered automation.",
+      "fr": "Pipelines RAG, embeddings et automatisation par LLM."
+    }
+  },
+  {
+    "title": "Tools",
+    "technologies": "Cursor, IntelijIDEA, Postman, SOAP UI, VSCode, Linux, Windows,ClickUp, Notion, ExcelDrawio",
+    "image": "services/tools.webp",
+    "description": {
+      "en": "Developer tooling, workflows & delivery automation.",
+      "fr": "Outillage développeur, workflows et automatisation de livraison."
+    }
+  }
+]

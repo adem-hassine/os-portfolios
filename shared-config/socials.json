@@ -1,0 +1,16 @@
+{
+  "socialLinks": {
+    "linkedin": "",
+    "github": "",
+    "upwork": "",
+    "instagram": "",
+    "facebook": "",
+    "whatsapp": "",
+    "malt": "",
+    "twitter": ""
+  },
+  "safari": {
+    "homepage": "https://example.com",
+    "searchEngine": "https://www.bing.com/search?q="
+  }
+}
