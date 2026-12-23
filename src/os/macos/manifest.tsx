@@ -16,7 +16,7 @@ const MacOSInternalFatalError = lazy(() =>
 
 const manifest: OsManifest = {
   id: 'macos',
-  label: 'MacOS — Portfolio Desktop',
+  label: 'MacOS — IPortfolio',
   hint: 'Boot the macOS-style portfolio experience',
   order: 1,
   entry: MACOS_ROUTES.BOOT,
